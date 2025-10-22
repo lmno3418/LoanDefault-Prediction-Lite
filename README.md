@@ -15,7 +15,7 @@ A modern, interactive web application for predicting loan default risk using a m
 ---
 
 ## 🖼️ Demo
-![App Screenshot](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/spaces/flask-example.png)
+![App Screenshot](./sample.png)
 *Sample UI — your app will look similar!*
 
 ---
